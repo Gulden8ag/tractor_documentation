@@ -1,8 +1,8 @@
 site_name: Agrotecnologías abiertas para México
 site_description: Kit de retrofit no invasivo para el manejo autónomo de tractores agrícolas. Universidad Iberoamericana Puebla.
 site_author: Equipo Agrotecnologías abiertas para México
-site_url: https://briansimpson01.github.io/Agrotecnologias-abiertas-para-mexico-/
-repo_url: https://github.com/BrianSimpson01/Agrotecnologias-abiertas-para-mexico-
+site_url: https://gulden8ag.github.io/tractor_documentation/
+repo_url: https://github.com/Gulden8ag/tractor_documentation
 repo_name: Agrotecnologias-abiertas-para-mexico-
 edit_uri: ""
 copyright: >
@@ -64,7 +64,7 @@ extra:
   generator: false
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/BrianSimpson01/Agrotecnologias-abiertas-para-mexico-
+      link: https://github.com/Gulden8ag/tractor_documentation
       name: Repositorio en GitHub
 
 markdown_extensions:

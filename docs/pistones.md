@@ -91,7 +91,7 @@ flowchart LR
 Archivos de SolidWorks del actuador de pistón (piezas `.SLDPRT`, ensambles `.SLDASM` y modelos `.STEP`).
 
 [:material-download: Descargar actuador de pistón (.zip, 11.7 MB)](recursos/cad/Piezas_Piston.zip){ .md-button .md-button--primary }
-[:material-download: Ensamble completo en el tractor (.zip, 202 MB)](https://github.com/BrianSimpson01/Agrotecnologias-abiertas-para-mexico-/releases/download/cad-v1/TRACTOR_ENSAMBLE_PISTONES.zip){ .md-button }
+[:material-download: Ensamble completo en el tractor (.zip, 202 MB)](https://github.com/Gulden8ag/tractor_documentation/releases/download/cad-v1/TRACTOR_ENSAMBLE_PISTONES.zip){ .md-button }
 
 | Grupo | Archivos |
 |---|---|

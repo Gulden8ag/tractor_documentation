@@ -12,7 +12,7 @@ El software corre en **ROS 2 Iron** sobre una **Jetson Nano**, a la que se conec
 [:material-download: Descargar navegación de la Jetson V7.3 (.zip)](recursos/software/jetson_navegacion_v7_3.zip){ .md-button .md-button--primary }
 [:material-download: Descargar simulación `ros2_ws` (.zip)](recursos/software/ros2_ws.zip){ .md-button }
 
-El código también está en las carpetas [`jetson/`](https://github.com/BrianSimpson01/Agrotecnologias-abiertas-para-mexico-/tree/main/jetson) y [`ros2_ws/`](https://github.com/BrianSimpson01/Agrotecnologias-abiertas-para-mexico-/tree/main/ros2_ws) de este repositorio.
+El código también está en las carpetas [`jetson/`](https://github.com/Gulden8ag/tractor_documentation/tree/main/jetson) y [`ros2_ws/`](https://github.com/Gulden8ag/tractor_documentation/tree/main/ros2_ws) de este repositorio.
 
 !!! warning "Avance y freno manuales"
     En la versión actual, la navegación **solo controla el volante**. El conductor maneja embrague, palanca, acelerador y freno, a unos 0.10–0.15 m/s, y frena cuando aparece **ALTO MANUAL** o **META ALCANZADA**. El nodo no publica en `/cmd_vel` ni frena el tractor.
@@ -98,7 +98,7 @@ Herramientas incluidas:
 | `monitor_rtk.py` | Muestra el estado del RTK |
 | `instalar_v73.py` / `restaurar_paquete.py` | Instala con respaldo o regresa a la versión anterior |
 
-La guía completa de instalación y de pruebas está en [`jetson/PRIMERO_LEEME.md`](https://github.com/BrianSimpson01/Agrotecnologias-abiertas-para-mexico-/blob/main/jetson/PRIMERO_LEEME.md), y el arranque paso a paso en [`ARRANQUE_COMPLETO.md`](https://github.com/BrianSimpson01/Agrotecnologias-abiertas-para-mexico-/blob/main/jetson/tractor_rtk_volante_prueba/ARRANQUE_COMPLETO.md). El resumen está en [Uso](uso.md#arranque-de-la-navegacion).
+La guía completa de instalación y de pruebas está en [`jetson/PRIMERO_LEEME.md`](https://github.com/Gulden8ag/tractor_documentation/blob/main/jetson/PRIMERO_LEEME.md), y el arranque paso a paso en [`ARRANQUE_COMPLETO.md`](https://github.com/Gulden8ag/tractor_documentation/blob/main/jetson/tractor_rtk_volante_prueba/ARRANQUE_COMPLETO.md). El resumen está en [Uso](uso.md#arranque-de-la-navegacion).
 
 ---
 

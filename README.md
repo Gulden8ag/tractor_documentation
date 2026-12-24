@@ -6,8 +6,8 @@
 
 Ingeniería Mecatrónica · Universidad Iberoamericana Puebla
 
-[![Sitio](https://img.shields.io/badge/Documentación-sitio_web-E00034?style=for-the-badge)](https://briansimpson01.github.io/Agrotecnologias-abiertas-para-mexico-/)
-[![ROS 2](https://img.shields.io/badge/ROS_2-Jetson_Nano-82786F?style=for-the-badge&logo=ros)](https://briansimpson01.github.io/Agrotecnologias-abiertas-para-mexico-/software/)
+[![Sitio](https://img.shields.io/badge/Documentación-sitio_web-E00034?style=for-the-badge)](https://gulden8ag.github.io/tractor_documentation/)
+[![ROS 2](https://img.shields.io/badge/ROS_2-Jetson_Nano-82786F?style=for-the-badge&logo=ros)](https://gulden8ag.github.io/tractor_documentation/software/)
 [![MkDocs Material](https://img.shields.io/badge/MkDocs-Material-1A1A1A?style=for-the-badge)](https://squidfunk.github.io/mkdocs-material/)
 
 </div>

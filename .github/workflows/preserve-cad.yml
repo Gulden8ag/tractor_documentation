@@ -1,0 +1,27 @@
+name: Preserve CAD assembly
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/preserve-cad.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  preserve:
+    if: github.repository == 'Gulden8ag/tractor_documentation' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download and verify student release
+        run: |
+          curl --fail --location --retry 3 --output TRACTOR_ENSAMBLE_PISTONES.zip https://github.com/BrianSimpson01/Agrotecnologias-abiertas-para-mexico-/releases/download/cad-v1/TRACTOR_ENSAMBLE_PISTONES.zip
+          echo 'ce649b7961e816e9d6ab0ccd720f7b8bf2238d7753c1bba3085e67e68144eeb3  TRACTOR_ENSAMBLE_PISTONES.zip' | sha256sum -c -
+      - name: Publish verified archive without replacing existing assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: Gulden8ag/tractor_documentation
+        run: |
+          if gh release view cad-v1 >/dev/null 2>&1; then
+            gh release upload cad-v1 TRACTOR_ENSAMBLE_PISTONES.zip
+          else
+            gh release create cad-v1 --verify-tag --title 'Ensamble del tractor' --notes 'Archivo original del equipo Agrotecnologías abiertas para México, Universidad Iberoamericana Puebla.' TRACTOR_ENSAMBLE_PISTONES.zip
+          fi
